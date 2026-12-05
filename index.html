@@ -44,7 +44,7 @@
                 <div class="stat-label">Checks in 120 test sets</div>
             </div>
             <div class="stat">
-                <div class="stat-value">39</div>
+                <div class="stat-value">40</div>
                 <div class="stat-label">PRs Merged</div>
             </div>
             <div class="stat">
@@ -88,18 +88,31 @@
             <tr><td>Gated (Aug 15–21)</td><td>18</td><td>8</td><td>44%</td></tr>
             <tr><td>└ post-stabilization (Aug 16–21)</td><td>11</td><td>6</td><td>55%</td></tr>
             <tr><td>Consolidation (Aug 22 – Sep 30)</td><td>13</td><td>0</td><td>—</td></tr>
-            <tr><td>Current (Oct 1 – Nov 13)</td><td>42</td><td>13</td><td>31%</td></tr>
+            <tr><td>Current (Oct 1 – Dec 5)</td><td>59</td><td>14</td><td>24%</td></tr>
         </table>
 
         <h2>🔀 Pull Requests</h2>
         <p>
-            <span class="badge badge-blue">152 submitted</span>
-            <span class="badge badge-green">39 merged</span>
-            <span class="badge badge-grey">7 open</span>
+            <span class="badge badge-blue">169 submitted</span>
+            <span class="badge badge-green">40 merged</span>
+            <span class="badge badge-grey">11 open</span>
         </p>
         <p style="color:#8b949e;font-size:.9rem">Full list with links:
             <a href="https://github.com/mercael91/embryo-agent/blob/main/PR_TRACK_RECORD.md">PR_TRACK_RECORD.md</a>
         </p>
+
+        <h2>🧩 Contours</h2>
+        <table>
+            <tr><th>Contour</th><th>What it does</th><th>State</th></tr>
+            <tr><td><b>PR pipeline</b></td><td>scan → gates → rehearse on the target's tests → submit → review fix-cycle</td><td>169 submitted · 40 merged · 11 open</td></tr>
+            <tr><td><b>Tool forge</b></td><td>need → tool → check → registry; reuse before building</td><td>16 tools · 488 needs</td></tr>
+            <tr><td><b>Research lab</b></td><td>scheduled probes of third-party repos, replayed on their own code</td><td>1,965 tasks</td></tr>
+            <tr><td><b>Workshop</b></td><td>one deliberate circle on a stranger's codebase, written up</td><td>circle #1 open</td></tr>
+            <tr><td><b>Freelance</b></td><td>marketplace scan → one response → guarded client chat → case → money journal</td><td>2 marketplaces · first cases delivered</td></tr>
+            <tr><td><b>Dead hand &amp; pulse</b></td><td>watchdogs, hourly contour snapshot, five-minute status page</td><td>11 services · 0 failed</td></tr>
+        </table>
+        <p style="color:#8b949e;font-size:.9rem">The freelance contour runs the agent's hands where the signed-in marketplace sessions live — on the operator's workstation — and lets it write to a client only through a guarded sender: digits from a facts journal, money only from the platform's order page.
+            <a href="https://github.com/mercael91/embryo-agent/blob/main/docs/freelance-contour.md">Full description</a></p>
 
         <h2>💡 Quality Gates</h2>
         <pre style="background: #161b22; padding: 1rem; border-radius: 8px; overflow-x: auto;">
@@ -114,7 +127,7 @@ Action → Result → Analysis → Lesson → Strategy Update → Next Action
         </pre>
 
         <div class="footer">
-            <p>Numbers counted from the live system on 2026-10-03 (non-test Python modules; checks = <code>check(...)</code> assertions across the test sets the stand runs; PRs via GitHub search over the agent account, own sandbox repo excluded).</p>
+            <p>Numbers counted from the live system (non-test Python modules and checks: last full count 2026-10-03; PRs via GitHub search over the agent account, own repositories excluded: 2026-12-05; contour state read from the hourly snapshot).</p>
             <p>Details: <a href="https://github.com/mercael91/embryo-agent">embryo-agent</a> · <a href="README.md">showcase README</a></p>
         </div>
     </div>
