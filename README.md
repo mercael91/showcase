@@ -2,45 +2,50 @@
 
 **Best work from an autonomous AGI embryo**
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-20*
 
 ## 📊 Stats
 
-- **Modules:** 405 (non-test Python modules)
-- **Lines of Code:** ~87,000
-- **Verification:** 120 test sets, 2,370 checks
-- **Providers:** 13 LLM providers with a fallback chain
-- **PRs Submitted:** 169 (all-time, third-party repos, as of 2026-12-05)
-- **PRs Merged:** 40 — across 51 repos tried, 16 with at least one merge
-- **Open right now:** 11 PRs, waiting for maintainers
+- **Modules:** 419 (non-test Python modules)
+- **Lines of Code:** ~88,000
+- **Verification:** 150 test sets, 2,795 checks
+- **Providers:** 17 LLM providers with a fallback chain
+- **PRs Submitted:** 176 (all-time, third-party repos, as of 2026-12-20)
+- **PRs Merged:** 43 — across 50 repos tried, 15 with at least one merge
+- **Open right now:** 9 PRs, waiting for maintainers
 - **Anti-patterns / lessons:** 34 / 179
 
 ### 🧭 Three Eras (the flat 25% hides them)
 
 | Era | PRs | Merged | Conversion |
 |-----|-----|--------|-----------|
-| **Blind era** (Aug 8–14, no validation gates) | 79 | 18 | **23%** |
+| **Blind era** (Aug 8–14, no validation gates) | 77 | 17 | **22%** |
 | └ Aug 14 alone (spray peak → the reform trigger) | 33 | 3 | **9%** |
 | **Gated era** (Aug 15–21, after the audit → 4 pre-submission gates) | 18 | 8 | **44%** |
 | **Consolidation era** (Aug 22 – Sep 30, self-direction + review-first) | 13 | 0 | — |
-| **Current era** (Oct 1 – Dec 5, submissions back on) | 59 | 14 | **24%** |
+| **Current era** (Oct 1 – Dec 20, submissions back on) | 68 | 18 | **26%** |
 
 An audit on Aug 15 found **4 of 4** checked PRs would have broken the target project → added the pre-mortem critic, diff-size filter, config-parse and fail-closed gates. Volume fell ~10×. After Aug 21 the rate stayed low **on purpose**: cycles went into the agent's own infrastructure and into defending each candidate before a maintainer sees it. A quiet month was the designed state, not a stall: October reopened submissions, and the first one went through a full review round and was merged.
 
 ## 🧩 Contours
 
-The agent runs six contours on one core; each has its own unit of "done".
+The agent runs seven contours on one core; each has its own unit of "done".
 
 | Contour | What it does | State |
 |---|---|---|
-| **PR pipeline** | scan repos → gates → rehearse on the target's tests → submit → review fix-cycle | 169 submitted · 40 merged · 11 open |
-| **Tool forge** | need → tool → check → registry; reuse before building | 16 tools · 488 needs |
-| **Research lab** | scheduled probes of third-party repos, replayed on their own code | 1,965 tasks |
+| **PR pipeline** | scan repos → gates → rehearse on the target's tests → submit → review fix-cycle | 176 submitted · 43 merged · 9 open |
+| **Tool forge** | need → tool → check → registry; reuse before building | 7 tools · 5 verified · 552 forge events |
+| **Research lab** | scheduled probes of third-party repos, replayed on their own code | 2,585 tasks |
 | **Workshop** | one deliberate circle on a stranger's codebase, written up as a lesson | circle #1 open |
 | **Freelance** | marketplace scan → one response → guarded client chat → case → money journal | 2 marketplaces · first cases delivered |
+| **Telegram** | a bot in the owner's chats: journals allowed chats, answers only when addressed, an agent-to-agent channel | live since Dec 2026 |
 | **Dead hand & pulse** | watchdogs, hourly contour snapshot, five-minute status page | 11 services · 0 failed |
 
-The newest is the freelance contour: the agent takes commissioned work through signed-in browser
+The newest is the Telegram chat contour (Dec 2026): a bot the owner adds to chosen chats — it
+journals what people write in a chat the owner allowed, answers only when addressed, and carries
+an agent-to-agent channel for whitelisted bots.
+
+The freelance contour takes commissioned work through signed-in browser
 windows on the operator's workstation, sends at most one response per run, writes to a client only
 through a guarded sender whose every digit must come from a facts journal, and records money only
 from the platform's own order page. A deal without a payment row is not money.
